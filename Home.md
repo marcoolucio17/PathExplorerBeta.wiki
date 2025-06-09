@@ -17,3 +17,5 @@ Bienvenido al wiki de PathExplorer Beta! A continuación podrás encontrar todos
 [Bitácora de pruebas - ReSolvers.pdf](https://github.com/user-attachments/files/20648188/Bitacora.de.pruebas.-.ReSolvers.1.pdf)
 
 [Diseño de pruebas - ReSolvers.pdf](https://github.com/user-attachments/files/20648189/Diseno.de.pruebas.-.ReSolvers.1.pdf)
+
+[Administración del Proyecto en Jira](https://tec-team-multiagentes.atlassian.net/jira/software/projects/PER/list?filter=type+%3D+%22Task%22+AND+status+%3D+%22Done%22&sortBy=updated&direction=DESC&atlOrigin=eyJpIjoiODRmODhmNGRmZDFhNGI2OTgzZmM4YzNjNmUzNjhhZTEiLCJwIjoiaiJ9)
