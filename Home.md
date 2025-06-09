@@ -1,8 +1,11 @@
 Bienvenido al wiki de PathExplorer Beta! A continuación podrás encontrar todos los documentos relevantes al desarrollo y planificación de la aplicación PathExplorer desarrollada por ReSolver para Accenture. 
 
 [Cierre Sprint 1 - ReSolver.pdf](https://github.com/user-attachments/files/20648127/Cierre.Sprint.1.-.ReSolver.1.pdf)
+
 [Cierre Sprint 2 - ReSolver.pdf](https://github.com/user-attachments/files/20648129/Cierre.Sprint.2.-.ReSolver.1.pdf)
+
 [Cierre Sprint 3 - ReSolver.pdf](https://github.com/user-attachments/files/20648133/Cierre.Sprint.3.-.ReSolver.pdf)
+
 [Cierre Sprint 4 - ReSolver.pdf](https://github.com/user-attachments/files/20648136/Cierre.Sprint.4.-.ReSolver.1.pdf)
 
 [Plan de Proyecto - ReSolver.pdf](https://github.com/user-attachments/files/20648139/Plan.de.Proyecto.-.ReSolver.1.pdf)
