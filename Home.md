@@ -11,7 +11,9 @@ Bienvenido al wiki de PathExplorer Beta! A continuación podrás encontrar todos
 [Plan de Proyecto - ReSolver.pdf](https://github.com/user-attachments/files/20648139/Plan.de.Proyecto.-.ReSolver.1.pdf)
 
 [Aplicación Metodológica y Gestión de Proyectos - ReSolver.pdf](https://github.com/user-attachments/files/20648144/Aplicacion.Metodologica.y.Gestion.de.Proyectos.-.ReSolver.pdf)
+
 [ArquitecturaDeSoftware_ReSolvers.pdf](https://github.com/user-attachments/files/20648149/ArquitecturaDeSoftware_ReSolvers.1.pdf)
 
 [Bitácora de pruebas - ReSolvers.pdf](https://github.com/user-attachments/files/20648188/Bitacora.de.pruebas.-.ReSolvers.1.pdf)
+
 [Diseño de pruebas - ReSolvers.pdf](https://github.com/user-attachments/files/20648189/Diseno.de.pruebas.-.ReSolvers.1.pdf)
